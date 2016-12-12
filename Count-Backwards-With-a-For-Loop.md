@@ -11,12 +11,12 @@ We'll start at i = 10 and loop while i > 0. We'll decrement i by 2 each loop wit
       ourArray.push(i);
     }
 
-	ourArray will now contain [10,8,6,4,2].
+    ourArray will now contain [10,8,6,4,2].
 
-	Let's change our initialization and final-expression so we can count backward by twos by odd numbers.
-	Instructions
+Let's change our initialization and final-expression so we can count backward by twos by odd numbers.
+Instructions
 
-	Push the odd numbers from 9 through 1 to myArray using a for loop.
+Push the odd numbers from 9 through 1 to myArray using a for loop.
 
 	// Example
 	var ourArray = [];
