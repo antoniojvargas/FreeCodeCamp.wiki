@@ -11,10 +11,10 @@ We'll start at i = 0 and loop while i < 10. We'll increment i by 2 each loop wit
 
 	ourArray will now contain [0,2,4,6,8].
 
-	Let's change our initialization so we can count by odd numbers.
-	Instructions
+Let's change our initialization so we can count by odd numbers.
+Instructions
 
-	Push the odd numbers from 1 through 9 to myArray using a for loop.
+Push the odd numbers from 1 through 9 to myArray using a for loop.
 
 	// Example
 	var ourArray = [];
