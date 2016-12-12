@@ -22,9 +22,9 @@ In the following example we initialize with i = 0 and iterate while our conditio
     }
 
 	ourArray will now contain [0,1,2,3,4].
-	Instructions
+Instructions
 
-	Use a for loop to work to push the values 1 through 5 onto myArray.
+Use a for loop to work to push the values 1 through 5 onto myArray.
 
 	// Example
 	var ourArray = [];
